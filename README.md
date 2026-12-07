@@ -69,7 +69,7 @@ python evaluate.py --dataset stl10
 python plots.py    --dataset stl10
 ```
 
-On Colab, open `colab_run.ipynb`, set `REPO_URL`, select a GPU runtime and run the cells in order.
+On Colab, open [`colab_run.ipynb`](https://colab.research.google.com/github/pedrobeber/mo433-vit-distillation/blob/main/colab_run.ipynb), select a GPU runtime and run the cells in order.
 The datasets are downloaded by torchvision on first use.
 
 ## Outputs (`runs/<dataset>/`)
