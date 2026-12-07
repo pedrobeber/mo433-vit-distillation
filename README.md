@@ -17,8 +17,6 @@ python tests/smoke_test.py   # optional, quick check on random data
 bash run_all.sh              # 30 trainings, evaluation, figures
 ```
 
-On Colab: open [`colab_run.ipynb`](https://colab.research.google.com/github/pedrobeber/mo433-vit-distillation/blob/main/colab_run.ipynb) with a GPU runtime.
-
 ## Files
 
 | File | Purpose |
